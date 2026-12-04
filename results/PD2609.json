@@ -9,11 +9,13 @@
     "snp": "A0000000000000A",
     "is_full": "true"
   },
-  "checked_at": "2026-12-04T01:35:30+00:00",
+  "checked_at": "2026-12-04T19:30:22+00:00",
   "result": {
-    "status": "error",
+    "status": "no_update",
     "data": {
-      "reason": "请求失败: 550 Server Error: Response Reset by EdgeOne for url: https://sysupgrade.vivo.com.cn/vgc/v2/getVgcAndPatch.do"
+      "retcode": 210,
+      "message": "无更新",
+      "detail": "{\"message\":\"无更新\",\"retcode\":210}"
     }
   }
 }
